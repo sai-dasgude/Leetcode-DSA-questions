@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/1020-number-of-enclaves) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 ## Design
 |  |
 | ------- |
@@ -131,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
