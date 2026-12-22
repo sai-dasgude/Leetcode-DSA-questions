@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0213-house-robber-ii) |
+| [0496-next-greater-element-i](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0542-01-matrix](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/saidasgude11work-sudo/DSA-450/tree/master/0001-two-sum) |
+| [0496-next-greater-element-i](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 ## Design
 |  |
@@ -139,5 +142,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
