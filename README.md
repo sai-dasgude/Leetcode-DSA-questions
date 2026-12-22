@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0130-surrounded-regions) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0200-number-of-islands) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0189-rotate-array) |
 | [1137-n-th-tribonacci-number](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/1137-n-th-tribonacci-number) |
 ## Simulation
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/saidasgude11work-sudo/Leetcode-DSA-questions/tree/master/0739-daily-temperatures) |
 ## Design
